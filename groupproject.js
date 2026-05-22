@@ -28,3 +28,5 @@ function validateEmail(email) {
     // Check if email contains '@' and '.'
     return email.includes('@') && email.includes('.');
 }
+
+console.log(validateEmail("alice@example.com"));
